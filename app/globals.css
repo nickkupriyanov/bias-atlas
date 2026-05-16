@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f4ee;
+  --surface: #fffdf8;
+  --surface-muted: #efede5;
+  --ink: #1d2526;
+  --ink-muted: #5f6b6d;
+  --line: #d9ded8;
+  --blue: #5d89a8;
+  --green: #73956f;
+  --sage: #dfe8dc;
+  --clay: #b98d73;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-atlas-blue: var(--blue);
+  --color-atlas-green: var(--green);
+  --color-atlas-sage: var(--sage);
+  --color-atlas-clay: var(--clay);
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(93, 137, 168, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(115, 149, 111, 0.045) 1px, transparent 1px),
+    var(--paper);
+  background-size: 40px 40px;
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: rgba(115, 149, 111, 0.24);
+}
+
+a,
+button,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(93, 137, 168, 0.55);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

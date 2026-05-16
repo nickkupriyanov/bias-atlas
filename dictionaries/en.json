@@ -1,0 +1,114 @@
+{
+  "brand": "Bias Atlas",
+  "metadata": {
+    "title": "Bias Atlas",
+    "description": "An interactive atlas of cognitive biases with practical explanations, examples, and antidotes.",
+    "keywords": [
+      "cognitive biases",
+      "decision making",
+      "psychology",
+      "critical thinking",
+      "product thinking"
+    ]
+  },
+  "nav": {
+    "atlas": "Atlas",
+    "about": "About"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Русский",
+    "switchAria": "Switch language to Russian"
+  },
+  "footer": {
+    "line1": "Bias Atlas is a concise field guide for clearer decisions.",
+    "line2": "No accounts. No tracking layer. Just local educational data."
+  },
+  "hero": {
+    "eyebrow": "Bias Atlas",
+    "title": "Explore the hidden patterns of thinking",
+    "description": "An interactive atlas of cognitive biases with simple explanations, everyday examples, and practical antidotes.",
+    "primaryCta": "Explore atlas",
+    "secondaryCta": "About the method",
+    "biases": "Biases",
+    "categories": "Categories",
+    "visualCards": [
+      ["Information", "Blue signals"],
+      ["Meaning", "Quiet stories"],
+      ["Action", "Green pressure"],
+      ["Memory", "Soft traces"]
+    ]
+  },
+  "atlas": {
+    "eyebrow": "Atlas",
+    "title": "Browse by the pressure your mind is solving for.",
+    "all": "All",
+    "allDescription": "Complete atlas",
+    "filterLabel": "Category filter",
+    "showAllAria": "Show all biases",
+    "filterByAria": "Filter by {category}",
+    "showing": "Showing",
+    "of": "of",
+    "biases": "biases",
+    "clearFilters": "Clear filters",
+    "emptyTitle": "No matching biases",
+    "emptyDescription": "Try a broader term or reset the category filter to return to the full atlas.",
+    "reset": "Reset atlas"
+  },
+  "search": {
+    "label": "Search biases",
+    "placeholder": "Bias title or description"
+  },
+  "cards": {
+    "explore": "Explore",
+    "exploreAria": "Explore {title}"
+  },
+  "featured": {
+    "eyebrow": "Featured biases",
+    "title": "Start with the patterns that shape everyday judgment."
+  },
+  "detail": {
+    "back": "Back to atlas",
+    "notFoundTitle": "Bias not found",
+    "sections": {
+      "longDescription": "Long explanation",
+      "everydayExample": "Everyday example",
+      "workExample": "Work/product example",
+      "howToNotice": "How to notice it",
+      "antidote": "Antidote"
+    },
+    "relatedEyebrow": "Related biases",
+    "relatedTitle": "Nearby patterns in the atlas"
+  },
+  "about": {
+    "metadataTitle": "About",
+    "metadataDescription": "Learn how Bias Atlas organizes cognitive biases into a practical, readable field guide.",
+    "eyebrow": "About Bias Atlas",
+    "title": "A practical map for noticing how judgment bends.",
+    "paragraphs": [
+      "Bias Atlas is an MVP educational site for exploring cognitive biases through plain explanations, everyday examples, workplace examples, and small antidotes that fit real decisions.",
+      "The atlas uses four broad categories inspired by how people filter information, create meaning, move quickly, and remember the past. It is not a diagnostic tool; it is a calmer way to pause before a decision hardens."
+    ],
+    "cta": "Explore the atlas",
+    "principlesTitle": "Editorial principles",
+    "principles": [
+      {
+        "title": "Concrete first",
+        "description": "Each bias includes an ordinary example and a work or product example so the concept can be recognized in context."
+      },
+      {
+        "title": "Actionable, not cynical",
+        "description": "The goal is better calibration, not labeling every thought as flawed. Each page closes with a practical antidote."
+      }
+    ],
+    "coverageEyebrow": "Coverage",
+    "coverageTitle": "{biases} biases across {categories} categories",
+    "categoryCount": "{count} biases"
+  },
+  "notFound": {
+    "eyebrow": "Missing page",
+    "title": "This part of the atlas is not mapped yet.",
+    "description": "The bias page may have moved, or the link points beyond the current MVP dataset.",
+    "cta": "Return to atlas"
+  }
+}
